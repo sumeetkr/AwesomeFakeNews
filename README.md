@@ -218,6 +218,8 @@ April, 2017, Eugenio Tacchini, Gabriele Ballarin, Marco L. Della Vedova, Stefano
 
 [Politifact](politifact.com)
 
+[The AI Slop Intelligence Dashboard Problem](https://labs.jamessawyer.co.uk/ai-slop-intelligence-dashboards/)
+
 # e) Related Work, but not necessarily on Fake-news
 2018, Kiran Garimella et al. [Political Discourse on Social Media: Echo Chambers, Gatekeepers, and the Price of Bipartisanship](https://arxiv.org/pdf/1801.01665.pdf)
 
@@ -226,4 +228,3 @@ April, 2017, Eugenio Tacchini, Gabriele Ballarin, Marco L. Della Vedova, Stefano
 For Social Media polarization and Echo-chambers, check this [github page](https://github.com/sumeetkr/AwesomeSocialMediaPolarizationAndEchoChambers)
 
 For Stance learning, check this [github page](https://github.com/sumeetkr/AwesomeStanceLearning)
-
